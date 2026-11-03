@@ -62,11 +62,9 @@ export const socials: Social[] = [
     id: "tiktok",
     network: "tiktok",
     name: "TikTok",
-    handle: "Sky Beach Bar and Seafood",
-    // A TikTok search for the restaurant, as supplied — replace with the direct
-    // profile link (https://www.tiktok.com/@…) when the client confirms the handle.
-    href: "https://www.tiktok.com/search?q=sky%20beach%20restaurant",
-    isProfile: false,
+    handle: "@skybeach24",
+    href: "https://www.tiktok.com/@skybeach24",
+    isProfile: true,
     inDock: true,
   },
 ];

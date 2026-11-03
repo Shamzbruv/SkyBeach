@@ -41,7 +41,8 @@ export default function ReservationsPage() {
             </p>
             <div className="direct-contact">
               <span>Prefer to reach out directly?</span>
-              <a href={`tel:${contact.mobileHref}`}>{contact.mobile}</a>
+              <a href={`tel:${contact.landlineHref}`}>Landline: {contact.landline}</a>
+              <a href={`tel:${contact.mobileHref}`}>Mobile / WhatsApp: {contact.mobile}</a>
               <a href={`mailto:${contact.email}`}>{contact.email}</a>
             </div>
           </aside>

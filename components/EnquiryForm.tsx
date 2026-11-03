@@ -439,7 +439,8 @@ export function EnquiryForm({ compact = false }: { compact?: boolean }) {
           <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer">
             WhatsApp
           </a>
-          , by phone at <a href={`tel:${contact.mobileHref}`}>{contact.mobile}</a>, or by
+          , by phone at <a href={`tel:${contact.landlineHref}`}>{contact.landline}</a> or{" "}
+          <a href={`tel:${contact.mobileHref}`}>{contact.mobile}</a>, or by
           email at <a href={`mailto:${contact.email}`}>{contact.email}</a>.
         </p>
       </div>

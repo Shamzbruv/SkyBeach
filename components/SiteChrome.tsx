@@ -144,7 +144,8 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
             <p className="footer-title">Visit & connect</p>
             <address>
               {contact.address}
-              <a href={`tel:${contact.mobileHref}`}>{contact.mobile}</a>
+              <a href={`tel:${contact.landlineHref}`}>Landline: {contact.landline}</a>
+              <a href={`tel:${contact.mobileHref}`}>Mobile / WhatsApp: {contact.mobile}</a>
               <a href={`mailto:${contact.email}`}>{contact.email}</a>
             </address>
             <div className="footer-social">
