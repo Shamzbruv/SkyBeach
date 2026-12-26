@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Analytics } from "@/components/Analytics";
 import { ConsentBanner } from "@/components/ConsentBanner";
+import { EventPopup } from "@/components/EventPopup";
 import { SiteChrome } from "@/components/SiteChrome";
 import { StructuredData } from "@/components/StructuredData";
 import { GA_MEASUREMENT_ID, analyticsBootstrapScript } from "@/lib/analytics";
@@ -116,6 +117,7 @@ export default function RootLayout({
         <SiteChrome>{children}</SiteChrome>
         <Analytics />
         <ConsentBanner />
+        <EventPopup />
       </body>
     </html>
   );

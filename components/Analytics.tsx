@@ -21,6 +21,7 @@ const tidy = (text: string | null | undefined) => (text ?? "").replace(/\s+/g, "
 
 function linkLocation(element: Element) {
   if (element.closest(".floating-dock")) return "floating_button";
+  if (element.closest(".event-popup")) return "event_popup";
   if (element.closest("header")) return "header";
   if (element.closest("footer")) return "footer";
   return "content";
